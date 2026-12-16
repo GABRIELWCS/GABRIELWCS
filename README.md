@@ -9,10 +9,12 @@ Sou um profissional formado em Análise de Desenvolvimento de Sistemas, com foco
 ---
 
 ## 🔭 Atualmente
-Estou desenvolvendo **projetos pessoais** para aprimorar meus conhecimentos e experiências em automação e análise de dados:  
+Estou desenvolvendo **projetos pessoais** para aprimorar meus conhecimentos e experiências em automação e análise de dados: 
+
+- [CerejaSync](https://github.com/GABRIELWCS/cerejasync)
+- [Production Pulse](https://github.com/GABRIELWCS/Production-Pulse).
 - [Automação em Python - Comprovantes](https://github.com/GABRIELWCS/Automacao-De-Comprovantes)
 - [Dashboard Industrial](https://github.com/GABRIELWCS/Dashboard-Industrial)
-- [Production Pulse](https://github.com/GABRIELWCS/Production-Pulse).
 ---
 
 ## 🌱 Aprendizado Atual
