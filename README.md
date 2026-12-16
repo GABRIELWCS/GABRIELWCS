@@ -16,9 +16,10 @@ Estou desenvolvendo **projetos pessoais** para aprimorar meus conhecimentos e ex
 ---
 
 ## 🌱 Aprendizado Atual
+- TypeScript | Next.js | Java Script
 - Python avançado  
 - Data Analytics e Estatística  
-- Banco de Dados (MySQL, PostgreSQL, SQL Server)  
+- Banco de Dados (MySQL, PostgreSQL, SQL Server, SupaBase)  
 - Automação de processos e dashboards interativos (Streamlit)
 
 ---
