@@ -3,7 +3,7 @@
 <h1 align="center">👋 Gabriel Souza</h1>
 
 <h3 align="center">
-Sou um profissional formado em Análise de Desenvolvimento de Sistemas, com foco em Análise de Dados e otimização de processos. Tenho paixão por transformar dados em informações valiosas e aprimorar constantemente minhas habilidades em Python, automação e análise de dados.
+Sou um profissional formado em Análise de Desenvolvimento de Sistemas, com foco de carreira em Desenvolvimento Web e otimização de processos. Tenho paixão por transformar dados em informações valiosas e aprimorar constantemente minhas habilidades em Python, automação e skills para desenvolvimento de sites, plataformas e sistemas que agregam valor ao negócio.
 </h3>
 
 ---
@@ -30,6 +30,8 @@ Estou desenvolvendo **projetos pessoais** para aprimorar meus conhecimentos e ex
 ---
 
 ## 💬 Competências
+- Automação de processos.
+- TypeScript | Next.js | Java Script - Desenvolvimento Web
 - Python, Pandas, NumPy  
 - Selenium e OCR  
 - Streamlit para dashboards interativos  
@@ -38,7 +40,7 @@ Estou desenvolvendo **projetos pessoais** para aprimorar meus conhecimentos e ex
 ---
 
 ## 📫 Contato
-- Email: bielwillian2@hotmail.com  
+- Email: gabriel.souzaprofissional@outlook.com 
 - LinkedIn: [Gabriel Souza](https://www.linkedin.com/in/gabriel-souza-553224247/?isSelfProfile=true)
 
 ---
